@@ -1,10 +1,10 @@
 <!-- ================= HEADER ================= -->
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=230&color=0:1E1B4B,50:6D28D9,100:E11D74&text=Jonathan%20Santana&fontSize=58&fontColor=FFFFFF&fontAlignY=38&desc=Desenvolvedor%20de%20Sistemas%20%7C%20Back-End%20%7C%20TI&descSize=20&descAlignY=58&animation=fadeIn" alt="Banner Jonathan Santana" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&height=230&color=0:1E1B4B,50:6D28D9,100:E11D74&text=Jonathan%20Santana&fontSize=58&fontColor=FFFFFF&fontAlignY=38&desc=Desenvolvedor%20de%20Sistemas%20%7C%20Back-End%20%7C%20UX%2FUI%20%7C%20IA%20aplicada&descSize=18&descAlignY=58&animation=fadeIn" alt="Banner Jonathan Santana" width="100%"/>
 
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=3000&pause=1000&color=FF2E88&center=true&vCenter=true&width=640&lines=%3E+Ol%C3%A1%2C+eu+sou+o+Jonathan;%3E+Construo+sistemas+simples+e+eficientes;%3E+Back-End+%7C+Acessibilidade+%7C+Open+Source;%3E+Tecnologia+%C3%A9+arte+em+forma+de+c%C3%B3digo" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=3000&pause=1000&color=FF2E88&center=true&vCenter=true&width=700&lines=%3E+Ol%C3%A1%2C+eu+sou+o+Jonathan;%3E+Construo+sistemas+simples+e+eficientes;%3E+Back-End+%7C+UX%2FUI+%7C+Cloud+%7C+IA+aplicada;%3E+Tecnologia+%C3%A9+arte+em+forma+de+c%C3%B3digo" alt="Typing SVG" />
 </a>
 
 <br/>
@@ -27,11 +27,12 @@
 
 > *"Technology, like art, is a magnificent exercise of human imagination."*
 
-Sou **desenvolvedor de sistemas** com foco em **back-end**, interessado em criar ferramentas que tornam a tecnologia **mais simples, acessível e colaborativa**. Meus projetos pessoais giram em torno de três ideias:
+Sou **desenvolvedor de sistemas** com foco em **back-end**, e gosto de unir engenharia, **design de produto** e **inteligência artificial** para criar ferramentas que tornam a tecnologia **mais simples, acessível e colaborativa**. Meus projetos pessoais giram em torno de quatro ideias:
 
 - **Simplicidade:** ferramentas poderosas sem a complexidade desnecessária
 - **Acessibilidade:** tecnologia que se adapta às pessoas, não o contrário
-- **Colaboração e open source:** construir junto, aprender junto
+- **Experiência de uso:** interfaces pensadas com UX/UI antes do primeiro commit
+- **IA como parceira de desenvolvimento:** usar agentes e LLMs para construir melhor e mais rápido
 
 <br/>
 
@@ -53,15 +54,31 @@ Sou **desenvolvedor de sistemas** com foco em **back-end**, interessado em criar
 <img src="https://img.shields.io/badge/Next.js-0D0B1A?style=for-the-badge&logo=nextdotjs&logoColor=FF2E88" alt="Next.js"/>
 <img src="https://img.shields.io/badge/Flutter-0D0B1A?style=for-the-badge&logo=flutter&logoColor=FF2E88" alt="Flutter"/>
 
-**Back-End, Dados & Tempo Real**
+**UX/UI Design**
 
-<img src="https://img.shields.io/badge/Node.js-0D0B1A?style=for-the-badge&logo=nodedotjs&logoColor=FF2E88" alt="Node.js"/>
-<img src="https://img.shields.io/badge/Firebase-0D0B1A?style=for-the-badge&logo=firebase&logoColor=FF2E88" alt="Firebase"/>
-<img src="https://img.shields.io/badge/Docker-0D0B1A?style=for-the-badge&logo=docker&logoColor=FF2E88" alt="Docker"/>
+<img src="https://img.shields.io/badge/Figma-0D0B1A?style=for-the-badge&logo=figma&logoColor=FF2E88" alt="Figma"/>
+<img src="https://img.shields.io/badge/UX%20Design-0D0B1A?style=for-the-badge&logoColor=FF2E88&color=0D0B1A&labelColor=0D0B1A" alt="UX Design"/>
+<img src="https://img.shields.io/badge/UI%20Design-0D0B1A?style=for-the-badge&logoColor=FF2E88&color=0D0B1A&labelColor=0D0B1A" alt="UI Design"/>
+<img src="https://img.shields.io/badge/Acessibilidade-0D0B1A?style=for-the-badge&logo=w3c&logoColor=FF2E88" alt="Acessibilidade"/>
 
-**Ferramentas & Plataformas**
+**Sistemas & Cloud**
 
 <img src="https://img.shields.io/badge/Linux-0D0B1A?style=for-the-badge&logo=linux&logoColor=FF2E88" alt="Linux"/>
+<img src="https://img.shields.io/badge/AWS-0D0B1A?style=for-the-badge&logoColor=FF2E88" alt="AWS"/>
+<img src="https://img.shields.io/badge/Firebase-0D0B1A?style=for-the-badge&logo=firebase&logoColor=FF2E88" alt="Firebase"/>
+<img src="https://img.shields.io/badge/Docker-0D0B1A?style=for-the-badge&logo=docker&logoColor=FF2E88" alt="Docker"/>
+<img src="https://img.shields.io/badge/Node.js-0D0B1A?style=for-the-badge&logo=nodedotjs&logoColor=FF2E88" alt="Node.js"/>
+
+**IA & Desenvolvimento assistido**
+
+<img src="https://img.shields.io/badge/IA%20Generativa-6D28D9?style=for-the-badge" alt="IA Generativa"/>
+<img src="https://img.shields.io/badge/LLMs-6D28D9?style=for-the-badge" alt="LLMs"/>
+<img src="https://img.shields.io/badge/Engenharia%20de%20Prompt-6D28D9?style=for-the-badge" alt="Engenharia de Prompt"/>
+<img src="https://img.shields.io/badge/Agentes%20de%20IA-6D28D9?style=for-the-badge" alt="Agentes de IA"/>
+<img src="https://img.shields.io/badge/Reasoning-6D28D9?style=for-the-badge" alt="Reasoning"/>
+
+**Ferramentas**
+
 <img src="https://img.shields.io/badge/Git-0D0B1A?style=for-the-badge&logo=git&logoColor=FF2E88" alt="Git"/>
 <img src="https://img.shields.io/badge/GitHub-0D0B1A?style=for-the-badge&logo=github&logoColor=FF2E88" alt="GitHub"/>
 <img src="https://img.shields.io/badge/VS%20Code-0D0B1A?style=for-the-badge&logo=visualstudiocode&logoColor=FF2E88" alt="VS Code"/>
@@ -74,6 +91,21 @@ Sou **desenvolvedor de sistemas** com foco em **back-end**, interessado em criar
 <img src="https://img.shields.io/badge/WebAssembly-0D0B1A?style=for-the-badge&logo=webassembly&logoColor=8B5CF6" alt="WebAssembly"/>
 
 </div>
+
+<br/>
+
+<!-- ================= IA ================= -->
+## 🤖 IA aplicada ao desenvolvimento
+
+Uso **inteligência artificial como ferramenta de engenharia**, não só como atalho. Meu foco é entender como esses sistemas funcionam para usá-los com critério:
+
+| Área | O que significa na prática |
+|---|---|
+| **LLMs & IA Generativa** | Entender como modelos de linguagem funcionam, seus limites e quando confiar (ou não) nas respostas |
+| **Engenharia de Prompt** | Escrever instruções claras, com contexto, exemplos e formato esperado para obter resultados consistentes |
+| **Agentes de IA** | Usar agentes que planejam e executam tarefas em várias etapas dentro do fluxo de desenvolvimento |
+| **Reasoning** | Conhecimento sobre modelos de raciocínio e quando vale a pena usá-los em problemas mais complexos |
+| **Desenvolvimento assistido por IA** | Combinar IA com revisão humana, testes e boas práticas para entregar código confiável |
 
 <br/>
 
